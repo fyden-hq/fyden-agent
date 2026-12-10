@@ -1,0 +1,20 @@
+{
+  "name": "fyden",
+  "displayName": "Fyden",
+  "version": "1.0.0",
+  "description": "Your LinkedIn posts, analytics, comments and followers in Claude: see what performed, write posts in your own voice, and schedule them on your Fyden content calendar.",
+  "author": {
+    "name": "Fyden",
+    "email": "axel@fyden.co",
+    "url": "https://fyden.co"
+  },
+  "homepage": "https://fyden.co",
+  "repository": "https://github.com/axelschapmann/fyden-agent",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://fyden.co/documentation/mcp/claude",
+  "supportUrl": "mailto:axel@fyden.co",
+  "privacyPolicyUrl": "https://fyden.co/privacy-policy",
+  "termsOfServiceUrl": "https://fyden.co/tos",
+  "keywords": ["linkedin", "analytics", "content", "scheduling", "social-media", "personal-branding", "mcp"]
+}

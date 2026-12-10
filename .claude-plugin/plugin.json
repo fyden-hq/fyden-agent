@@ -9,7 +9,7 @@
     "url": "https://fyden.co"
   },
   "homepage": "https://fyden.co",
-  "repository": "https://github.com/axelschapmann/fyden-agent",
+  "repository": "https://github.com/fyden-hq/fyden-agent",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://fyden.co/documentation/mcp",

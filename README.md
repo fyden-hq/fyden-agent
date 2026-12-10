@@ -23,7 +23,7 @@ A Fyden account with an active plan or trial is required.
 **Claude**: from Claude's connector and plugin directory, search for Fyden. In Claude Code:
 
 ```
-/plugin marketplace add axelschapmann/fyden-agent
+/plugin marketplace add fyden-hq/fyden-agent
 /plugin install fyden@fyden-agent
 ```
 

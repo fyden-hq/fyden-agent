@@ -8,7 +8,7 @@
     "url": "https://fyden.co"
   },
   "homepage": "https://fyden.co",
-  "repository": "https://github.com/axelschapmann/fyden-agent",
+  "repository": "https://github.com/fyden-hq/fyden-agent",
   "license": "MIT",
   "logo": ".claude-plugin/icon.png",
   "keywords": ["fyden", "linkedin", "linkedin-analytics", "content-calendar", "personal-branding"],

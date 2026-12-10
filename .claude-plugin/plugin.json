@@ -12,7 +12,7 @@
   "repository": "https://github.com/axelschapmann/fyden-agent",
   "license": "MIT",
   "icon": "./assets/icon.png",
-  "documentationUrl": "https://fyden.co/documentation/mcp/claude",
+  "documentationUrl": "https://fyden.co/documentation/mcp",
   "supportUrl": "mailto:axel@fyden.co",
   "privacyPolicyUrl": "https://fyden.co/privacy-policy",
   "termsOfServiceUrl": "https://fyden.co/tos",

@@ -51,8 +51,7 @@ Fyden's [privacy policy](https://fyden.co/privacy-policy) and [terms](https://fy
 
 ## Documentation and support
 
-- Setup guide for Claude: https://fyden.co/documentation/mcp/claude
-- Every tool, with what it does: https://fyden.co/documentation/mcp
+- Documentation: https://fyden.co/documentation/mcp
 - Support: axel@fyden.co
 
 ## License

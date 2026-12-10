@@ -1,6 +1,6 @@
 ---
 name: write-linkedin-post
-description: Write a LinkedIn post in the user's own voice with Fyden, save it as a draft on their Fyden content calendar, and schedule it once they confirm. Use when the user asks to write, draft, repurpose, edit or schedule a LinkedIn post.
+description: "Write a LinkedIn post in the user's own voice with Fyden, save it as a draft on their Fyden content calendar, and schedule it once they confirm. Use when the user asks to write, draft, repurpose, edit or schedule a LinkedIn post."
 ---
 
 # Write and schedule a LinkedIn post with Fyden

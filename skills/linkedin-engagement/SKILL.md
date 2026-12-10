@@ -1,6 +1,6 @@
 ---
 name: linkedin-engagement
-description: Review the user's LinkedIn engagement with Fyden: the comments they left on other people's posts, their custom feeds of creators and the people they saved. Use when the user asks who they support, what they commented on, or about their feeds and saved people.
+description: "Review the user's LinkedIn engagement with Fyden: the comments they left on other people's posts, their custom feeds of creators and the people they saved. Use when the user asks who they support, what they commented on, or about their feeds and saved people."
 ---
 
 # LinkedIn engagement with Fyden

@@ -1,6 +1,6 @@
 ---
 name: linkedin-performance
-description: Analyze the user's LinkedIn performance with Fyden. Use when the user asks which posts worked, how a period compares to another, when to post, how their followers grow, or wants an image of their LinkedIn stats.
+description: "Analyze the user's LinkedIn performance with Fyden. Use when the user asks which posts worked, how a period compares to another, when to post, how their followers grow, or wants an image of their LinkedIn stats."
 ---
 
 # LinkedIn performance with Fyden

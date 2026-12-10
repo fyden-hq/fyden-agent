@@ -1,0 +1,22 @@
+{
+  "name": "fyden-agent",
+  "description": "The Fyden plugin: your LinkedIn data, analytics and content calendar in Grok.",
+  "owner": {
+    "name": "Fyden",
+    "email": "axel@fyden.co"
+  },
+  "plugins": [
+    {
+      "name": "fyden",
+      "description": "Your LinkedIn posts, analytics, comments and followers in Grok: see what performed, write posts in your own voice, and schedule them on your Fyden content calendar.",
+      "category": "productivity",
+      "source": {
+        "type": "local",
+        "path": "./"
+      },
+      "homepage": "https://fyden.co",
+      "keywords": ["fyden", "linkedin", "linkedin-analytics"],
+      "domains": ["fyden.co"]
+    }
+  ]
+}

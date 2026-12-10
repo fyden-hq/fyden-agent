@@ -11,13 +11,18 @@ The plugin holds no code: the tools live on the Fyden MCP server (`https://mcp.f
 ## Release
 
 1. Make the change.
-2. Raise `version` in `.claude-plugin/plugin.json` **and** in the `fyden` entry of `.claude-plugin/marketplace.json` (same number).
+2. Raise `version` (same number) in `.claude-plugin/plugin.json`, in the `fyden` entry of `.claude-plugin/marketplace.json`, and in `.grok-plugin/plugin.json`.
 3. Add a line to `CHANGELOG.md`.
 4. Check: `claude plugin validate .`
 5. Commit, then tag: `claude plugin tag .` (creates `fyden--v<version>` after checking both manifests agree).
 6. Push the commit and the tag.
 
 The directory tracks the default branch: it picks up the new commit on its own, or from **Check for new commits** in the submission. A first listing gets a human review; later versions are held only when a check flags them. The live listing keeps serving the last published version until the new one is published.
+
+## Grok Build
+
+- `.grok-plugin/plugin.json` repeats the skills and the MCP server inline (`mcpServers`), `.grok-plugin/mcp.json` the server alone: keep them in step with `.mcp.json`.
+- The official xAI marketplace (github.com/xai-org/plugin-marketplace) pins a 40-character commit SHA. To ship an update there, open a PR that bumps the `sha` of the `fyden` entry and regenerates their index; don't add a second entry.
 
 ## Rules from the directory
 

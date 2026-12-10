@@ -1,0 +1,22 @@
+{
+  "name": "fyden",
+  "version": "1.0.0",
+  "description": "Your LinkedIn posts, analytics, comments and followers in Grok: see what performed, write posts in your own voice, and schedule them on your Fyden content calendar.",
+  "author": {
+    "name": "Fyden",
+    "email": "axel@fyden.co",
+    "url": "https://fyden.co"
+  },
+  "homepage": "https://fyden.co",
+  "repository": "https://github.com/axelschapmann/fyden-agent",
+  "license": "MIT",
+  "logo": ".claude-plugin/icon.png",
+  "keywords": ["fyden", "linkedin", "linkedin-analytics", "content-calendar", "personal-branding"],
+  "skills": ["./skills/linkedin-performance", "./skills/write-linkedin-post", "./skills/linkedin-engagement"],
+  "mcpServers": {
+    "fyden": {
+      "type": "http",
+      "url": "https://mcp.fyden.co"
+    }
+  }
+}
